@@ -8,6 +8,8 @@
     "dev:https": "node server/index.js --dev --https",
     "hermes-adapter": "node server/hermes-gateway-adapter.js",
     "demo-gateway": "node server/demo-gateway-adapter.js",
+    "codex-adapter": "node server/codex-runtime-adapter.js",
+    "codex-account": "node scripts/codex-account.js",
     "build": "next build",
     "start": "node server/index.js",
     "lint": "eslint .",
